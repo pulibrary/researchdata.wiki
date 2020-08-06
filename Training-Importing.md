@@ -8,7 +8,7 @@ We will run a one time import of past events when we set the system up using the
 ```
 cd /var/www/researchdata/current
 drush config:status # make sure the status is in sync
-sudo -u www-data vi sites/default/config/migrate_plus.migration.event_csv_importer.yml # change line 13 to the file location
+sudo -u nginx vi sites/default/config/migrate_plus.migration.event_csv_importer.yml # change line 13 to the file location
 drush config:import
 drush migrate:import -y event_csv_importer
 ```
