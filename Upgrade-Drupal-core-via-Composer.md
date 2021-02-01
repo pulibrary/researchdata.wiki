@@ -1,4 +1,4 @@
-prefix with `lando ` if running locally:
+Prefix with `lando ` if running locally:
 
 ```
 composer outdated "drupal/*"
