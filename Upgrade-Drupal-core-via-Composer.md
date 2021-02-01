@@ -2,7 +2,7 @@ Prefix with `lando ` if running locally:
 
 ```
 composer outdated "drupal/*"
-composer update drupal/core 'drupal/core-*' --with-all-dependencies
+composer update drupal/core-recommended --with-all-dependencies
 ```
 As needed:
 ```
