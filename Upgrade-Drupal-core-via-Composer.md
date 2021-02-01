@@ -1,6 +1,6 @@
 ```
 composer outdated "drupal/*"
-composer update drupal/core-recommended --with-dependencies
+composer update drupal/core-recommended --with-all-dependencies
 ```
 As needed:
 ```
